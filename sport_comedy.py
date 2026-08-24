@@ -139,7 +139,7 @@ st.markdown("""
 
 """, unsafe_allow_html=True)
 st.sidebar.image("sport_sideimage.png")
-#st.sidebar.image("sport_sideimg.png")
+#st.sidebar.image("Img.png")
 
 st.write("")
 st.sidebar.title("About Project ⬇️")
